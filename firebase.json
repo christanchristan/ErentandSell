@@ -1,0 +1,41 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "homerentapp-3bd59",
+          "appId": "1:145748437168:android:850acaac3e0f1b0697f375",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "homerentapp-3bd59",
+          "configurations": {
+            "android": "1:145748437168:android:850acaac3e0f1b0697f375",
+            "ios": "1:145748437168:ios:4b9c8e410ae7ae6897f375",
+            "macos": "1:145748437168:ios:4b9c8e410ae7ae6897f375",
+            "web": "1:145748437168:web:68820f42e506a27c97f375",
+            "windows": "1:145748437168:web:8eb06be88de8b15e97f375"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "disallowLegacyRuntimeConfig": true,
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ],
+      "predeploy": [
+                ]
+    }
+  ]
+}
